@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="level">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="money" type="xs:int"/>
+
+                <xs:element name="map">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="row" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="col" type="TileType" maxOccurs="unbounded"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="enemyPath">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="path" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:attribute name="row" type="GridRow" use="required"/>
+                                    <xs:attribute name="col" type="GridCol" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="wave" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="enemy" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:attribute name="type" type="EnemyType" use="required"/>
+                                    <xs:attribute name="delay" type="NonNegativeInt" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:simpleType name="TileType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="C"/>
+            <xs:enumeration value="H"/>
+            <xs:enumeration value="V"/>
+            <xs:enumeration value="UR"/>
+            <xs:enumeration value="UL"/>
+            <xs:enumeration value="DR"/>
+            <xs:enumeration value="DL"/>
+            <xs:enumeration value="PB"/>
+            <xs:enumeration value="B"/>
+            <xs:enumeration value="BT"/>
+            <xs:enumeration value="BF"/>
+            <xs:enumeration value="BP"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="EnemyType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Simple"/>
+            <xs:enumeration value="Heavy"/>
+            <xs:enumeration value="Strong"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="NonNegativeInt">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="GridRow">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="5"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="GridCol">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="7"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

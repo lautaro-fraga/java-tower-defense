@@ -1,0 +1,68 @@
+<level>
+    <money>100</money>
+    <map>
+        <row>
+            <col>H</col><col>H</col><col>H</col><col>H</col><col>H</col><col>H</col><col>DR</col><col>C</col>
+        </row>
+        <row>
+            <col>C</col><col>C</col><col>B</col><col>C</col><col>C</col><col>B</col><col>V</col><col>C</col>
+        </row>
+        <row>
+            <col>C</col><col>UL</col><col>H</col><col>H</col><col>H</col><col>H</col><col>UR</col><col>C</col>
+        </row>
+        <row>
+            <col>C</col><col>V</col><col>B</col><col>C</col><col>C</col><col>C</col><col>C</col><col>C</col>
+        </row>
+        <row>
+            <col>C</col><col>DL</col><col>H</col><col>H</col><col>H</col><col>H</col><col>H</col><col>PB</col>
+        </row>
+        <row>
+            <col>C</col><col>C</col><col>C</col><col>C</col><col>C</col><col>C</col><col>C</col><col>C</col>
+        </row>
+    </map>
+    <enemyPath>
+        <path row="0" col="0"/>
+        <path row="0" col="6"/>
+        <path row="2" col="6"/>
+        <path row="2" col="1"/>
+        <path row="4" col="1"/>
+        <path row="4" col="7"/>
+    </enemyPath>
+    <wave>
+        <enemy type="Simple" delay="3"/>
+        <enemy type="Simple" delay="3"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="1"/>
+
+        <enemy type="Strong" delay="5"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Strong" delay="3"/>
+        <enemy type="Strong" delay="2"/>
+        <enemy type="Simple" delay="1"/>
+        <enemy type="Simple" delay="1"/>
+
+        <enemy type="Heavy" delay="5"/>
+        <enemy type="Simple" delay="2"/>
+        <enemy type="Simple" delay="1"/>
+        <enemy type="Heavy" delay="4"/>
+        <enemy type="Strong" delay="2"/>
+        <enemy type="Strong" delay="2"/>
+        <enemy type="Heavy" delay="3"/>
+
+        <enemy type="Simple" delay="6"/>
+        <enemy type="Simple" delay="1"/>
+        <enemy type="Simple" delay="1"/>
+        <enemy type="Simple" delay="1"/>
+        <enemy type="Strong" delay="2"/>
+        <enemy type="Strong" delay="1"/>
+        <enemy type="Strong" delay="1"/>
+        <enemy type="Heavy" delay="2"/>
+        <enemy type="Heavy" delay="2"/>
+        <enemy type="Strong" delay="1"/>
+        <enemy type="Heavy" delay="2"/>
+    </wave>
+</level>

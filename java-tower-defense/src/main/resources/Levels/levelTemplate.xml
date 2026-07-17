@@ -1,0 +1,51 @@
+<level>
+    <money></money>
+    <map>
+        <row>
+            <col></col><col></col><col></col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+        <row>
+            <col></col><col></col><col></col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+        <row>
+            <col></col><col></col><col></col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+        <row>
+            <col></col><col></col><col>R</col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+        <row>
+            <col></col><col></col><col></col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+        <row>
+            <col></col><col></col><col></col><col></col><col></col><col></col><col></col><col></col>
+        </row>
+    </map>
+    <enemyPath>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+        <path row="" col=""/>
+    </enemyPath>
+    <wave>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+        <enemy type="" delay=""/>
+    </wave>
+</level>
