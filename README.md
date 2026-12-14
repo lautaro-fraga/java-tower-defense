@@ -1,42 +1,50 @@
-# Tower Defense en Java
+<p align="right">
+  <b>English</b> | <a href="README.es.md">Español</a>
+</p>
 
-Videojuego del género Tower Defense desarrollado en Java. El proyecto fue diseñado aplicando conceptos de Programación Orientada a Objetos (POO) y estructurado bajo el patrón arquitectónico Modelo-Vista-Controlador (MVC) para separar la lógica de negocio de la interfaz gráfica.
+# Tower Defense in Java
 
-**Tecnologías utilizadas:**
+A Tower Defense game developed in Java. The project was designed using Object-Oriented Programming (OOP) principles and structured following the Model–View–Controller (MVC) architectural pattern to separate the game logic from the graphical user interface.
+
+**Technologies used:**
+
 * Java 25
-* JavaFX 25 (Interfaz Gráfica y Multimedia)
-* JUnit Jupiter (Pruebas Unitarias)
-* Maven (Gestión de dependencias)
+* JavaFX 25 (GUI and Multimedia)
+* JUnit Jupiter (Unit Testing)
+* Maven (Dependency Management)
 
 ---
 
-### Contexto Académico
+### Academic Background
 
-Este proyecto comenzó como un trabajo práctico para el curso Essaya de la materia Paradigmas de Programación de la FIUBA, con el objetivo de evaluar la correcta aplicación de la Programación Orientada a Objetos.
-
----
-
-### Refactorización y Mejoras de Rendimiento
-
-Tras la finalización académica del proyecto, realicé una refactorización del código base para optimizar el rendimiento y mejorar el diseño arquitectónico:
-
-* **Eliminación de jerarquías redundantes (Uso de `Records`):** Originalmente, el juego utilizaba clases abstractas con múltiples subclases para cada tipo de enemigo y torreta. Dado que el comportamiento era idéntico y solo variaban los atributos, unifiqué las entidades en una única clase `Enemy` y una clase `Turret`. Las estadísticas base de cada tipo ahora se modelan utilizando `Records` de Java y se almacenan en un diccionarios en las clases `EnemyFactory` y `TurretFactory`. Las instancias individuales solo guardan una referencia a su `Record` correspondiente, evitando la duplicación de datos estáticos en memoria.
-
-* **Object Pooling:** Implementé un sistema de *Pool* de objetos para el *spawn* de los enemigos y de los proyectiles. En lugar de instanciar y destruir objetos constantemente, los enemigos derrotados se desactivan y se reciclan para las siguientes oleadas y los proyectiles se desactivan cuando impactan y se reciclan en un disparo posterior, reduciendo la carga del *Garbage Collector* y mejorando el rendimiento.
+This project began as a programming assignment for the Essaya course of *Programming Paradigms* at FIUBA, with the goal of evaluating the correct application of Object-Oriented Programming principles.
 
 ---
 
-### Instrucciones de Ejecución
+### Refactoring and Performance Improvements
 
-**Requisitos previos:** * JDK 25 o superior.
-* Apache Maven instalado.
+After the academic submission, I refactored the codebase to improve both performance and the overall architectural design:
 
-Para ejecutar el juego, abrir una terminal en el directorio raíz del proyecto (donde se encuentra el archivo `pom.xml`) y utilizar el plugin de JavaFX incluido:
+* **Eliminating redundant class hierarchies (using `Records`):** Originally, the game used abstract classes with multiple subclasses for each enemy and turret type. Since their behavior was identical and only their attributes differed, I consolidated them into a single `Enemy` class and a single `Turret` class. The base statistics for each type are now modeled using Java `Records` and stored in hash maps within the `EnemyFactory` and `TurretFactory` classes. Individual instances only store a reference to their corresponding `Record`, avoiding the duplication of static data in memory.
+
+* **Object Pooling:** I implemented an object pooling system for spawning enemies and projectiles. Instead of constantly creating and destroying objects, defeated enemies are deactivated and recycled for future waves, while projectiles are deactivated upon impact and reused for subsequent shots. This reduces the workload of the garbage collector and improves overall performance.
+
+---
+
+### Running the Application
+
+**Prerequisites:**
+
+* JDK 25 or later.
+* Apache Maven installed.
+
+To run the game, open a terminal in the project's root directory (where the `pom.xml` file is located) and use the included JavaFX plugin:
 
 ```bash
 mvn clean javafx:run
 ```
-Para ejecutar la suite de pruebas unitarias:
+
+To run the unit test suite:
 
 ```bash
 mvn test
@@ -44,18 +52,19 @@ mvn test
 
 ---
 
-### Controles:
+### Controls
 
-El juego usa únicamente el mouse. Para colocar una torreta se debe clickear el tipo de torreta en la tienda y luego clickear en alguno de los puestos de construcción. Puede colocarse una torreta de otro tipo en un puesto en el que ya hay una torreta colocada, reemplazando la torreta que se encontraba en dicho puesto. 
-
----
-
-### Créditos sobre assets utilizados
-
-Los sprites que utilizamos son los que brindó la cátedra y los sonidos fueron obtenidos de pixabay.com/sound-effects/.
+The game is played entirely with the mouse. To place a turret, click on the desired turret type in the shop, then click on one of the available building spots. A turret can be replaced at any time by selecting a different turret type and clicking on an occupied building spot.
 
 ---
 
-### Agradecimientos
+### Asset Credits
 
-Agradezco al profesor Diego Essaya, al JTP Santiago Maraggi, al ayudante de cátedra Luca Salluzzi, que fue el corrector del trabajo práctico y a Luca Ezequiel Ranieli, que fue mi compañero en el trabajo práctico.
+The sprites used in the game were provided by the course staff, and the sound effects were obtained from pixabay.com/sound-effects/.
+
+---
+
+### Acknowledgments
+
+I would like to thank Professor Diego Essaya, Head of Practical Assignments Santiago Maraggi, Teaching Assistant Luca Salluzzi, who reviewed the assignment, and Luca Ezequiel Ranieli, my teammate for the original project.
+
